@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Piece Timeline | Git Style Branches</title>
+  <meta name="description" content="Interactive One Piece Timeline in Git-Branching style, built with focus on a11y, UX, and performance.">
+  <link rel="stylesheet" href="styles.css">
+  <!-- As per guidelines, we prioritize SEO and rendering performance in the head loading -->
+</head>
+<body>
+  <header class="app-header">
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">☀️ Light Theme</button>
+    <h1>
+      One Piece Timeline
+      <svg width="300" height="24" viewBox="0 0 300 24" class="title-timeline-divider" aria-hidden="true" style="display: block; margin: 0.75rem auto 0; overflow: visible;">
+        <line x1="10" y1="12" x2="290" y2="12" stroke="#D70000" stroke-width="4" stroke-linecap="round"/>
+        <path d="M 60 12 C 80 12, 80 4, 100 4 L 180 4 C 200 4, 200 12, 220 12" stroke="#60BFF5" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M 140 12 C 160 12, 160 20, 180 20 L 250 20" stroke="#FFCE00" stroke-width="3" fill="none" stroke-linecap="round"/>
+        
+        <circle cx="60" cy="12" r="5" fill="var(--bg-color)" stroke="#D70000" stroke-width="3"/>
+        <circle cx="140" cy="12" r="5" fill="var(--bg-color)" stroke="#D70000" stroke-width="3"/>
+        <circle cx="220" cy="12" r="5" fill="var(--bg-color)" stroke="#D70000" stroke-width="3"/>
+
+        <circle cx="100" cy="4" r="4" fill="var(--bg-color)" stroke="#60BFF5" stroke-width="2.5"/>
+        <circle cx="180" cy="4" r="4" fill="var(--bg-color)" stroke="#60BFF5" stroke-width="2.5"/>
+
+        <circle cx="180" cy="20" r="4" fill="var(--bg-color)" stroke="#FFCE00" stroke-width="2.5"/>
+        <circle cx="250" cy="20" r="4" fill="var(--bg-color)" stroke="#FFCE00" stroke-width="2.5"/>
+      </svg>
+    </h1>
+    <p>Parallel stories, branches, and reunifications of the Grand Fleet and Straw Hats.</p>
+    <div class="filter-controls" style="margin-top: var(--space-md); margin-bottom: var(--space-sm);">
+       <label for="branch-filter" style="margin-right: var(--space-sm); font-weight: bold;">Focus on Branch:</label>
+       <select id="branch-filter" style="padding: 0.5rem; border-radius: var(--radius-md); background: var(--surface-color); color: var(--text-primary); border: 1px solid var(--border-color); cursor: pointer;"></select>
+    </div>
+    <button id="jump-roger" class="jump-button">⚓ Start at the Pirate Era (Roger's Execution) ↓</button>
+  </header>
+
+  <main class="timeline-container">
+    <div class="zoom-controls">
+      <button id="zoom-out" aria-label="Zoom Out">-</button>
+      <button id="zoom-reset" aria-label="Reset Zoom">100%</button>
+      <button id="zoom-in" aria-label="Zoom In">+</button>
+    </div>
+    <div id="timeline" class="timeline">
+      <!-- The SVG will be built dynamically without forcing aggressive Layout Reflow -->
+      <svg id="timeline-svg" class="timeline-svg" aria-hidden="true"></svg>
+      <!-- Semantic feed with flexible and accessible rendering -->
+      <div id="events-container" class="events-container" role="feed" aria-label="Timeline of events in the One Piece history">
+        <!-- Content inserted dynamically (app.js) -->
+      </div>
+    </div>
+  </main>
+
+  <footer class="app-footer">
+    <p>&copy; 2026 One Piece AntiGravity. UI/UX Engineering Focused on the Story.</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

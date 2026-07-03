@@ -1,0 +1,82 @@
+{
+  "settings": {
+    "branches": {
+      "main": {
+        "color": "#D70000",
+        "name": "Straw Hat Pirates"
+      },
+      "branch-roger": {
+        "color": "#84202A",
+        "name": "Gold D. Roger Path"
+      },
+      "branch-rayleigh": {
+        "color": "#95a5a6",
+        "name": "Silvers Rayleigh Path"
+      }
+    }
+  },
+  "events": [
+    {
+      "id": "evt-roger-start",
+      "title": "Birth of the Pirate King",
+      "branch": "branch-roger",
+      "chapter": "96",
+      "episode": "45",
+      "location": "Loguetown",
+      "description": "Gold D. Roger is born in Loguetown.",
+      "wikiLink": "https://onepiece.fandom.com/wiki/Gol_D._Roger"
+    },
+    {
+      "id": "evt-rayleigh-start",
+      "title": "Living in a Stolen Boat",
+      "branch": "branch-rayleigh",
+      "chapter": "603",
+      "episode": "523",
+      "location": "East Blue",
+      "description": "Rayleigh loses everything in a house fire and starts living a cynical, solitary life in a boat he stole from the docks.",
+      "wikiLink": "https://onepiece.fandom.com/wiki/Silvers_Rayleigh"
+    },
+    {
+      "id": "evt-ro-ray-meet",
+      "title": "The Recruitment",
+      "branch": "branch-rayleigh",
+      "mergeTo": "branch-roger",
+      "chapter": "603",
+      "episode": "523",
+      "location": "Unconfirmed",
+      "description": "Roger appears out of nowhere and recruits Rayleigh: 'Our meeting is destiny! Let's turn this world upside down!'",
+      "wikiLink": "https://onepiece.fandom.com/wiki/Gol_D._Roger"
+    },
+    {
+      "id": "evt-roger-kuja",
+      "title": "The Kuja Pirates",
+      "branch": "branch-roger",
+      "chapter": "1156",
+      "episode": "",
+      "location": "Unknown",
+      "description": "The Roger Pirates attacked the Kuja Pirates, with the goal of having Shakuyaku join them.",
+      "wikiLink": "https://onepiece.fandom.com/wiki/Gol_D._Roger"
+    },
+    {
+      "id": "evt-roger-exec",
+      "title": "Execution of the Pirate King",
+      "branch": "branch-roger",
+      "mergeTo": "main",
+      "chapter": "1",
+      "episode": "1",
+      "location": "Loguetown",
+      "description": "My treasure? If you want it, I'll grant it! Search on! All the world had to offer, I left in that place!",
+      "wikiLink": "https://onepiece.fandom.com/wiki/Gol_D._Roger"
+    },
+    {
+      "id": "evt-001",
+      "title": "Romance Dawn",
+      "branch": "main",
+      "chapter": "1",
+      "episode": "1",
+      "location": "Dawn Island",
+      "description": "At the resounding sound of the executioner's blade, a boy from Foosha Village (Monkey D. Luffy) decades later begins his saga mirroring the King.",
+      "wikiLink": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy"
+    }
+  ]
+}
